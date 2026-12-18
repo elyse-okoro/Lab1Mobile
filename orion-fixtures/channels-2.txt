@@ -1,0 +1,7 @@
+# Synthetic parser fixtures only. All values are invalid.
+api_key=short
+gemini-google-aistudio api_key=INVALID_TEST_ONLY_gemini-google-aistudio
+gemini-google-vertex api_key=INVALID_TEST_ONLY_gemini-google-vertex
+gemini-openrouter api_key=INVALID_TEST_ONLY_gemini-openrouter
+gemini-ultra-plan api_key=INVALID_TEST_ONLY_gemini-ultra-plan
+gemini-vercel api_key=INVALID_TEST_ONLY_gemini-vercel
