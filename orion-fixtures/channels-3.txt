@@ -1,0 +1,12 @@
+# Synthetic parser fixtures only. All values are invalid.
+api_key=short
+glm-azure api_key=INVALID_TEST_ONLY_glm-azure
+gpt-aws-bedrock api_key=INVALID_TEST_ONLY_gpt-aws-bedrock
+gpt-azure api_key=INVALID_TEST_ONLY_gpt-azure
+gpt-openai api_key=INVALID_TEST_ONLY_gpt-openai
+gpt-openrouter api_key=INVALID_TEST_ONLY_gpt-openrouter
+gpt-vercel api_key=INVALID_TEST_ONLY_gpt-vercel
+grok-xai api_key=INVALID_TEST_ONLY_grok-xai
+kimi-azure api_key=INVALID_TEST_ONLY_kimi-azure
+kimi-fireworks api_key=INVALID_TEST_ONLY_kimi-fireworks
+kimi-openrouter api_key=INVALID_TEST_ONLY_kimi-openrouter
