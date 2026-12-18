@@ -1,0 +1,13 @@
+# Synthetic parser fixtures only. All values are invalid.
+api_key=short
+claude-anthropic api_key=INVALID_TEST_ONLY_claude-anthropic
+claude-aws-bedrock api_key=INVALID_TEST_ONLY_claude-aws-bedrock
+claude-azure api_key=INVALID_TEST_ONLY_claude-azure
+claude-google-vertex api_key=INVALID_TEST_ONLY_claude-google-vertex
+claude-max-plan api_key=INVALID_TEST_ONLY_claude-max-plan
+claude-nousresearch api_key=INVALID_TEST_ONLY_claude-nousresearch
+claude-opencode api_key=INVALID_TEST_ONLY_claude-opencode
+claude-openrouter api_key=INVALID_TEST_ONLY_claude-openrouter
+claude-poe api_key=INVALID_TEST_ONLY_claude-poe
+claude-tokenrouter api_key=INVALID_TEST_ONLY_claude-tokenrouter
+claude-vercel api_key=INVALID_TEST_ONLY_claude-vercel
